@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SHOPING BAG – Trang chủ</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">SHOPING BAG</a>
+      <nav class="nav">
+        <a href="index.html">Trang chủ</a>
+        <a href="products.html">Cửa hàng</a>
+        <a href="#">Tin tức</a>
+        <a href="#">Liên hệ</a>
+      </nav>
+      <div class="icons">
+        <a aria-label="Search" href="#">🔍</a>
+        <a aria-label="Cart" href="cart.html">👜 <span id="cartCount">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="overline">Bộ sưu tập mới</p>
+        <h1>TÚI XÁCH<br><span>SHOPING BAG</span></h1>
+        <p class="sub">Chất lượng đỉnh – thiết kế tối giản – giá hợp lý</p>
+        <a class="btn" href="products.html">Mua ngay</a>
+      </div>
+      <div class="hero-media">
+        <img src="images/banner1.webp" alt="Hero bag">
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured products -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Sản phẩm nổi bật</h2>
+        <p>Những mẫu bán chạy tuần này</p>
+      </div>
+
+      <div class="product-row">
+        <!-- Product 1 -->
+        <article class="product-card">
+          <a class="thumb-link" href="product.html?id=bag-box-black">
+            <figure class="thumb">
+              <img src="images/tui1.webp" alt="Túi da hộp đen">
+            </figure>
+          </a>
+          <div class="info">
+            <h3 class="name"><a href="product.html?id=bag-box-black">Túi da hộp đen</a></h3>
+            <div class="meta">
+              <span class="price">900.000₫</span>
+              <a class="link" href="product.html?id=bag-box-black">Xem chi tiết</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card">
+          <a class="thumb-link" href="product.html?id=sling-navy">
+            <figure class="thumb">
+              <img src="images/tuicheo.webp" alt="Túi chéo nam">
+            </figure>
+          </a>
+          <div class="info">
+            <h3 class="name"><a href="product.html?id=sling-navy">Túi chéo nam</a></h3>
+            <div class="meta">
+              <span class="price">800.000₫</span>
+              <a class="link" href="product.html?id=sling-navy">Xem chi tiết</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card">
+          <a class="thumb-link" href="product.html?id=wallet-flag">
+            <figure class="thumb">
+              <img src="images/vi.webp" alt="Ví nam">
+            </figure>
+          </a>
+          <div class="info">
+            <h3 class="name"><a href="product.html?id=wallet-flag">Ví nam</a></h3>
+            <div class="meta">
+              <span class="price">500.000₫</span>
+              <a class="link" href="product.html?id=wallet-flag">Xem chi tiết</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category banners -->
+  <section class="section">
+    <div class="container cat-grid">
+      <a class="cat-card cat-left" href="products.html">
+        <img src="images/banner3.webp" alt="Túi xách">
+        <div class="cat-overlay">
+          <h3>TÚI XÁCH</h3>
+        </div>
+      </a>
+      <a class="cat-card cat-right" href="products.html">
+        <img src="images/banner2.webp" alt="Ví nam">
+        <div class="cat-overlay">
+          <h3>VÍ NAM</h3>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 SHOPINBAG.</p>
+    </div>
+  </footer>
+
+  <!-- JS để cập nhật số lượng giỏ hàng, v.v. -->
+  <script src="app.js"></script>
+</body>
+</html>

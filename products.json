@@ -1,0 +1,5 @@
+[
+  { "id": "bag-box-black", "name": "Túi da hộp đen", "price": 900000, "img": "images/tui1.webp" },
+  { "id": "sling-navy",    "name": "Túi chéo nam",   "price": 800000, "img": "images/tuicheo.webp" },
+  { "id": "wallet-flag",   "name": "Ví nam",        "price": 500000, "img": "images/vi.webp" }
+]
